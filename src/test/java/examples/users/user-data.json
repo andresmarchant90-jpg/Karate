@@ -1,0 +1,4 @@
+{
+  "postSchema": { "id": "#number", "userId": "#number" },
+  "newPostRequest": { "title": "Karate Test", "body": "Test", "userId": 1 }
+}
